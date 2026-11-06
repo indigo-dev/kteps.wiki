@@ -1,10 +1,10 @@
 ### 🚴‍♂️ Kteps Wiki
 
 * [[Home]]
-* [[Projektdokumentation]]
-* [[BLE-Protokoll & Spezifikation|BLE-Protokoll]]
-* [[Installationsanleitung]]
-* [[Fehleranalyse & Logcat|Fehleranalyse-und-Logcat]]
+* [[Project Documentation|Project-Documentation]]
+* [[BLE Protocol & Specification|BLE-Protocol]]
+* [[Installation Guide|Installation-Guide]]
+* [[Troubleshooting & Logcat|Troubleshooting-and-Logcat]]
 
 ---
 
