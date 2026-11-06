@@ -10,7 +10,7 @@
   * **Ausgangslage:** Warum EW-EN100 kein ANT+ LEV nutzt, sondern proprietäres Shimano BLE
   * **Projektziele:** Vollständige Integration ohne Zusatz-Hardware
   * **Technische Lösung:** Reverse-Engineering des BLE-Protokolls, Hybrid-Batterie-Management und Hammerhead `BluetoothCoordinator` Lifecycle
-* 📡 **[[BLE-Protokoll|BLE-Protokoll & Byte-Spezifikation]]:**
+* 📡 **[[BLE-Protokoll & Byte-Spezifikation|BLE-Protokoll]]:**
   * **Shimano GATT-Architektur:** Services, Characteristics & Base-UUID
   * **Hardware-Kompatibilität & Bonding:** EW-EN100, SC-EM800, SC-E7000 vs. SC-E8000
   * **Byte-Aufschlüsselung:** Pakete `0x02`, `0x03` und `0x01` auf Characteristic `0x2AC1`
@@ -20,7 +20,7 @@
   * APK per ADB oder Companion App installieren
   * Berechtigungen erteilen
   * Sensor koppeln & Datenfelder im Profil anlegen
-* 🛠️ **[[Fehleranalyse-und-Logcat|Fehleranalyse & Logcat-Anleitung]]:** 
+* 🛠️ **[[Fehleranalyse & Logcat-Anleitung|Fehleranalyse-und-Logcat]]:** 
   * Vorbereitung (Warum Kaltstart/Neustart nötig ist, Sensor vorher entfernen)
   * Schritt-für-Schritt-Aufzeichnung per ADB am PC
   * Was das Log aussagt und wie du es für den Support bereitstellst

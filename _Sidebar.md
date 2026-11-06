@@ -2,9 +2,9 @@
 
 * [[Home]]
 * [[Projektdokumentation]]
-* [[BLE-Protokoll|BLE-Protokoll & Spezifikation]]
+* [[BLE-Protokoll & Spezifikation|BLE-Protokoll]]
 * [[Installationsanleitung]]
-* [[Fehleranalyse-und-Logcat|Fehleranalyse & Logcat]]
+* [[Fehleranalyse & Logcat|Fehleranalyse-und-Logcat]]
 
 ---
 

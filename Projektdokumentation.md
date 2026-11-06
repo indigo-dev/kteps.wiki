@@ -62,7 +62,7 @@ Kteps basiert auf dem offiziellen Hammerhead Extension SDK (**`karoo-ext`**) und
   * Characteristic **`0x2AC1`**: Überträgt per GATT-Notification kontinuierlich zwei Kern-Paketarten:
     * **Paket `0x02` (Echtzeitdaten):** Unterstützungsmodus, Geschwindigkeit (0.1 km/h Auflösung), Fahrer-Watt und Trittfrequenz.
     * **Paket `0x03` (Distanz & Reichweite):** 32-Bit Gesamtkilometerstand des Motors sowie Restreichweiten in km für Boost, Trail und Eco.
-  * *(Hinweis: Eine vollständige Byte-für-Byte Aufschlüsselung aller Pakete inkl. ungenutzter Di2-, Profil- und Fehler-Bytes befindet sich in der [[BLE-Protokoll|BLE-Protokoll & Byte-Spezifikation]]).*
+  * *(Hinweis: Eine vollständige Byte-für-Byte Aufschlüsselung aller Pakete inkl. ungenutzter Di2-, Profil- und Fehler-Bytes befindet sich in der [[BLE-Protokoll & Byte-Spezifikation|BLE-Protokoll]]).*
 
 ### B. Hybrid-Batteriemanagement
 * Shimano trennt Telemetrie und Akkustand strikt: Der Akkustand wird über den offiziellen Bluetooth SIG Dienst **Battery Service (`0x180F` / `0x2A19`)** bereitgestellt.
